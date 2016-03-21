@@ -5,5 +5,5 @@ Andando met en relation les conducteurs et les passagers grâce à des algorithm
 Un système de  notifications sobre et non envahissant a été mis en place afin de vous prévenir des opportunités de covoiturage.  
 Un chat direct permet aux utilisateurs de rentrer en contact, de planifier les horaires et le lieu de leur rendez-vous.  
 Après avoir covoituré, les passagers ont la possibilité de noter et de faire des commentaires sur les conducteurs et vice-versa.   
-L’option “only girl” est disponible pour les femmes qui désirent voyager entre femmes en toute confiance.   
+L’option “only girl” est disponible pour les femmes qui désirent voyager entre elles en toute confiance.   
 Andando pour un covoiturage simple, écolo et économique.
