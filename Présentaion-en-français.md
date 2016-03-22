@@ -1,0 +1,1 @@
+[Andando présentation en fran_ais](https://docs.google.com/presentation/d/1H7vlxBNzj_I2kf25swi5Cy_f6so-vEFCh1TMiOpZqEw/edit?ts=56ed6f46#slide=id.g120ac2e1eb_0_155)
