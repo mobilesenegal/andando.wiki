@@ -36,6 +36,7 @@ Andando est actuellement disponible en téléchargement gratuit sur la play stor
 [Andando présentation en français](https://docs.google.com/presentation/d/1H7vlxBNzj_I2kf25swi5Cy_f6so-vEFCh1TMiOpZqEw/edit?ts=56ed6f46#slide=id.g120ac2e1eb_0_155)
 
 - Eco-friendly and money-saving carpooling
+[Andando pitch in English](https://docs.google.com/presentation/d/1Ip5IgXLC9MWDikxD8WVundN5KqvmFRWbLK2vHvpcLXg/edit#slide=id.g10e1ca9650_0_24)
 
 # POSTER 
 ![Poster](http://192.99.13.36/andandoo/images/poster2.PNG)
