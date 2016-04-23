@@ -35,3 +35,4 @@ Andando est actuellement disponible en téléchargement gratuit sur la play stor
 Andando pour un covoiturage simple, écolo et économique ! Créez un trajet, trouvez des covoitureurs et planifiez sereinement votre voyage.
 
 # POSTER 
+![Poster](http://192.99.13.36/andandoo/images/poster2.PNG)
