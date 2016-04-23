@@ -1,6 +1,8 @@
-[Andando](https://play.google.com/store/apps/details?id=dev.cityway.andando) est une plateforme mobile qui apporte une solution pour réduire les frais de transport et contribuer à la lutte pour la préservation de la planète.
+[Andando](https://play.google.com/store/apps/details?id=dev.cityway.andando) est une plateforme mobile de covoiturage qui apporte une solution pour réduire les frais de transport et contribuer à la lutte pour la préservation de la planète.
 
 ![Andando](http://192.99.13.36/andandoo/images/coverMYOUTH2.png)
+
+# PAGE WEB
 
 Visitez la [page de présentation d'Andando](http://192.99.13.36/andandoo/index.html).
 
@@ -10,7 +12,7 @@ Visitez la [page de présentation d'Andando](http://192.99.13.36/andandoo/index.
 + hamidoukan@gmail.com  +221 77 706 25 75
 
 
-# L'EQUIPE
+# EQUIPE
 ![Andando](http://192.99.13.36/andandoo/images/equipe1.PNG)
 
 
@@ -25,14 +27,16 @@ Après avoir covoituré, les passagers ont la possibilité de noter et de faire 
 L’option “only girl” est disponible pour les femmes qui désirent voyager entre elles en toute confiance.   
 Andando pour un covoiturage simple, écolo et économique. 
 
-
-
 # TELECHARGEMENT
+
 Andando est actuellement disponible en téléchargement gratuit sur la play store google [ici](https://play.google.com/store/apps/details?id=dev.cityway.andando)
 
 # PRESENTATION DE L'APPLICATION
+
 ![Andando](http://192.99.13.36/andandoo/images/all4.PNG)
 
 ![Andando](http://192.99.13.36/andandoo/images/s1.jpg)
 
+# PITCHES 
 
+# POSTER 
