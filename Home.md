@@ -19,7 +19,18 @@ Visitez la [page de présentation d'Andando](http://192.99.13.36/andandoo/index.
 
 
 # DESCRIPTION
-Andando est une application de covoiturage qui propose une solution concrète aux problèmes liés aux émissions excessives de gaz à effet de serre en aidant à réduire le nombre de voitures sur les routes. Outre son impact écologique, covoiturer avec Andando vous permet de faire des économies substantielles en partageant vos frais de voyage avec vos covoitureurs. L'application fonctionne en temps réel et permet de covoiturer sur tous les types de trajets: domicile travail, de ville en ville, occasionnel … etc. C'est efficace, économique et convivial ! Andando met en relation les conducteurs et les passagers grâce à des algorithmes de recherche que nous affinons de jour en jour pour un rendu optimal. Un système de notifications sobre et non envahissant a été mis en place afin de vous prévenir des opportunités de covoiturage. Un chat direct permet aux utilisateurs de rentrer en contact, de planifier les horaires et le lieu de leur rendez-vous. Après avoir covoituré, les passagers ont la possibilité de noter et de faire des commentaires sur les conducteurs et vice versa. L’option “only girl” est disponible pour les femmes qui désirent voyager entre elles en toute confiance.    Andando pour un covoiturage simple, écolo et économique. 
+Andando est une application de covoiturage qui propose une solution concrète aux problèmes liés aux émissions excessives de gaz à effet de serre en aidant à réduire le nombre de voitures sur les routes. Outre son impact écologique, covoiturer avec Andando vous permet de faire des économies substantielles en partageant vos frais de voyage avec vos covoitureurs.  
+L'application fonctionne en temps réel et permet de covoiturer sur tous les types de trajets: domicile travail, de ville en ville, occasionnel … etc. C'est efficace, économique et convivial ! Andando met en relation les conducteurs et les passagers grâce à des algorithmes de recherche que nous affinons de jour en jour pour un rendu optimal. Un système de notifications sobre et non envahissant a été mis en place afin de vous prévenir des opportunités de covoiturage. Un chat direct permet aux utilisateurs de rentrer en contact, de planifier les horaires et le lieu de leur rendez-vous.   
+Après avoir covoituré, les passagers ont la possibilité de noter et de faire des commentaires sur les conducteurs et vice versa. L’option “only girl” est disponible pour les femmes qui désirent voyager entre elles en toute confiance.    
+Andando pour un covoiturage simple, écolo et économique.   
+
+***
+    
+Andando carpool offers a concrete solution to the problem of excessive emissions of greenhouse gases by helping to reduce the number of cars on the roads.   
+Besides its ecological impact, carpool with Andando helps you make substantial savings by sharing your travel spending with other users. The application works in real time and allows to carpool on all types of trips: home to work, from town to town, casual ... etc. It is efficient, economical and easy to use !   
+Andando connects drivers and passengers through search algorithms we refine daily for best results and, in a non-invasive way, notifies you about the best carpools opportunities. A live chat allows users to get in touch, plan and schedules their appointment. Passengers and conductors can rate and comment on each other, making the application more sociable and help new users to make choices.    
+The "only girl" option is also available for women who want to travel together with confidence.    
+Andando for a simple, green and economical carpooling. 
 
 # TELECHARGEMENT
 
