@@ -5,9 +5,9 @@
 ![Andando](http://192.99.13.36/andandoo/images/coverMYOUTH2.png)
 
 # PAGE WEB
-www.andando.sn
-Visitez la [page de présentation d'Andando](http://192.99.13.36/andandoo/index.html).
-Suivez pas à pas l'aventure Andando sur notre blog www.blog.andando.sn
++ www.andando.sn
++ Visitez la [page de présentation d'Andando](http://192.99.13.36/andandoo/index.html).
++ Suivez pas à pas l'aventure Andando sur notre blog www.blog.andando.sn
 
 
 # CONTACT
